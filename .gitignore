@@ -1,0 +1,25 @@
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Node / Next.js (dashboard) ---
+node_modules/
+.next/
+tsconfig.tsbuildinfo
+
+# --- Env / secrets ---
+.env
+.env.local
+.env*.local
+
+# --- Generated data (regenerate with generator/) ---
+# events.jsonl is ~14MB of synthetic output; regenerate instead of committing.
+data/events.jsonl
+
+# --- OS / editor ---
+.DS_Store
+*.log
+
+.claude
